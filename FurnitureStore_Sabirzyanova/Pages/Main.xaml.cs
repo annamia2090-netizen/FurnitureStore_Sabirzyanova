@@ -12,6 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using FurnitureStore_Sabirzyanova.Classes;
 
 namespace FurnitureStore_Sabirzyanova.Pages
 {
@@ -24,7 +25,12 @@ namespace FurnitureStore_Sabirzyanova.Pages
         public Main()
         {
             InitializeComponent();
-            items.Add(new Item("Шкаф", 20000, ""));
+            items.Add(new Item("Шкаф", 20000, "img1.jpg"));
+            items.Add(new Item("Стол", 8000, "img2.jpg"));
+            items.Add(new Item("Диван", 3000, "img3.jpg"));
+            items.Add(new Item("Стул", 25000, "img4.jpg"));
+            items.Add(new Item("Кровать", 18000, "img5.jpg"));
+            items.Add(new Item("Тумба", 12000, "img6.jpg"));
             LoadItems();
         }
         public void LoadItems() {
